@@ -1,4 +1,4 @@
-* Create Airport Class from XML file containing Airport name, shortcode, latitude, and longitude.
+* Create Airport Class from JSON file containing Airport name, shortcode, latitude, and longitude.
 *     Since this does not update frequently, we should host the xml file that contains this.
 
 * Use airport class to populate the "Departing Airport" dropdown box.
